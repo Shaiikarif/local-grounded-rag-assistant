@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "calibration_dataset": "evaluation/datasets/calibration_v4.json",
+  "calibration_counts": {
+    "total": 36,
+    "positive": 20,
+    "negative_near_miss": 10,
+    "negative_ood": 6
+  },
+  "corpus_leakage_with_benchmark_v4": "zero_shared_cases_or_seeded_facts",
+  "modes": {
+    "dense": {
+      "score_semantics": "chroma_cosine_distance_lower_is_better",
+      "decision_rule": "abstain if best_dense_distance > RELEVANCE_MAX_DISTANCE",
+      "threshold": 0.80,
+      "previous_threshold": 0.90,
+      "calibration_false_rejection": "0/20 (0.0%)",
+      "calibration_ood_rejection": "6/6 (100.0%)",
+      "calibration_nearmiss_pre_llm_rejection": "1/10 (10.0%)"
+    },
+    "keyword": {
+      "score_semantics": "bm25_okapi_and_non_stopword_idf_coverage_higher_is_better",
+      "decision_rule": "abstain if best_bm25 < BM25_MIN_SCORE or idf_coverage < BM25_MIN_IDF_COVERAGE",
+      "thresholds": {
+        "BM25_MIN_SCORE": 1.5,
+        "BM25_MIN_IDF_COVERAGE": 0.15
+      },
+      "calibration_false_rejection": "1/20 (5.0%, zero-lexical-overlap paraphrase CAL-SEM-02)",
+      "calibration_ood_rejection": "6/6 (100.0%)",
+      "calibration_nearmiss_pre_llm_rejection": "3/10 (30.0%)"
+    },
+    "hybrid": {
+      "score_semantics": "weighted_rrf_rank_plus_dual_channel_confidence",
+      "decision_rule": "never threshold RRF rank score directly; abstain pre-LLM only when BOTH best_dense_distance > RELEVANCE_MAX_DISTANCE AND (best_bm25 < BM25_MIN_SCORE or idf_coverage < HYBRID_MIN_KEYWORD_COVERAGE)",
+      "thresholds": {
+        "RELEVANCE_MAX_DISTANCE": 0.80,
+        "BM25_MIN_SCORE": 1.5,
+        "HYBRID_MIN_KEYWORD_COVERAGE": 0.20,
+        "RRF_DENSE_WEIGHT": 0.35,
+        "RRF_KEYWORD_WEIGHT": 0.65,
+        "HYBRID_CANDIDATE_POOL": 8
+      },
+      "calibration_false_rejection": "0/20 (0.0%)",
+      "calibration_ood_rejection": "6/6 (100.0%)",
+      "calibration_nearmiss_pre_llm_rejection": "0/10 (handled downstream by LLM + citation_validator)"
+    },
+    "cross_encoder_reranked": {
+      "score_semantics": "ms_marco_MiniLM_L_6_v2_logit_higher_is_better",
+      "decision_rule": "when actual_reranking_backend == 'cross_encoder', abstain if best_rerank_logit < RERANK_MIN_SCORE; if rrf_fallback occurred, delegate cleanly to hybrid dual-channel rule",
+      "threshold": {
+        "RERANK_MIN_SCORE": -3.0
+      },
+      "calibration_false_rejection": "0/20 (0.0%)",
+      "calibration_ood_rejection": "6/6 (100.0%)",
+      "calibration_nearmiss_pre_llm_rejection": "6/10 (60.0%)"
+    }
+  }
+}

@@ -1,0 +1,566 @@
+[
+  {
+    "id": "CAL-POS-01",
+    "query": "Under Ref DOC-25-P04 of the 2023 Release Pipeline Archive, which Audit Control ID, regional controller, and Workday module apply?",
+    "category": "entity_numerical",
+    "expected_answer": "Under DOC-25-P04 (eng_release_2023_archive.pdf p.4), Audit Control ID #14 applies with regional controller Priya Nair via Workday Expense Module B.",
+    "relevant_docs": [
+      "eng_release_2023_archive.pdf"
+    ],
+    "relevant_pages": [
+      4
+    ],
+    "relevant_chunk_ids": [
+      "eng_release_2023_archive.pdf_p4_c0"
+    ],
+    "relevance_explanation": "Calibration target strictly on untouched DOC-25 p.4.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "cal_type=answerable_exact_ref"
+  },
+  {
+    "id": "CAL-POS-02",
+    "query": "Under Ref DOC-28-P06 in sec_pentest_report_2025, who is the delegated regional controller and what Audit Control ID applies?",
+    "category": "entity_numerical",
+    "expected_answer": "Under DOC-28-P06 (sec_pentest_report_2025.pdf p.6), Audit Control ID #30 applies with regional controller Kenji Sato via Workday Expense Module B.",
+    "relevant_docs": [
+      "sec_pentest_report_2025.pdf"
+    ],
+    "relevant_pages": [
+      6
+    ],
+    "relevant_chunk_ids": [
+      "sec_pentest_report_2025.pdf_p6_c0"
+    ],
+    "relevance_explanation": "Calibration target strictly on untouched DOC-28 p.6.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "cal_type=answerable_exact_ref"
+  },
+  {
+    "id": "CAL-POS-03",
+    "query": "In the LATAM Corporate Travel & Expense Policy Section 8.1 (Ref DOC-30-P08), what Audit Control ID and regional controller are assigned?",
+    "category": "entity_numerical",
+    "expected_answer": "Under DOC-30-P08 (fin_travel_schedule_latam_2026.pdf p.8), Audit Control ID #45 applies with regional controller Priya Nair via Workday Expense Module B.",
+    "relevant_docs": [
+      "fin_travel_schedule_latam_2026.pdf"
+    ],
+    "relevant_pages": [
+      8
+    ],
+    "relevant_chunk_ids": [
+      "fin_travel_schedule_latam_2026.pdf_p8_c0"
+    ],
+    "relevance_explanation": "Calibration target strictly on untouched DOC-30 p.8.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "cal_type=answerable_exact_ref"
+  },
+  {
+    "id": "CAL-POS-04",
+    "query": "According to Cloud FinOps Chargeback Framework Ref DOC-31-P10, which Audit Control ID and regional controller oversee variance review?",
+    "category": "entity_numerical",
+    "expected_answer": "Under DOC-31-P10 (fin_cloud_cost_allocation_2026.pdf p.10), Audit Control ID #59 applies with regional controller David Lindqvist via Workday Expense Module B.",
+    "relevant_docs": [
+      "fin_cloud_cost_allocation_2026.pdf"
+    ],
+    "relevant_pages": [
+      10
+    ],
+    "relevant_chunk_ids": [
+      "fin_cloud_cost_allocation_2026.pdf_p10_c0"
+    ],
+    "relevance_explanation": "Calibration target strictly on untouched DOC-31 p.10.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "cal_type=answerable_exact_ref"
+  },
+  {
+    "id": "CAL-POS-05",
+    "query": "In London Bishopsgate Office Facilities Guide Section 12.1 (Ref DOC-35-P12), which Audit Control ID and regional controller apply?",
+    "category": "entity_numerical",
+    "expected_answer": "Under DOC-35-P12 (ops_london_facilities_2026.pdf p.12), Audit Control ID #73 applies with regional controller Priya Nair via Workday Expense Module B.",
+    "relevant_docs": [
+      "ops_london_facilities_2026.pdf"
+    ],
+    "relevant_pages": [
+      12
+    ],
+    "relevant_chunk_ids": [
+      "ops_london_facilities_2026.pdf_p12_c0"
+    ],
+    "relevance_explanation": "Calibration target strictly on untouched DOC-35 p.12.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "cal_type=answerable_exact_ref"
+  },
+  {
+    "id": "CAL-POS-06",
+    "query": "Under SOC 2 Type II Control Evidence Binder Ref DOC-39-P14, what Audit Control ID and regional controller govern quarterly audit review?",
+    "category": "entity_numerical",
+    "expected_answer": "Under DOC-39-P14 (sec_soc2_audit_evidence_2025.pdf p.14), Audit Control ID #86 applies with regional controller Marcus Vance via Workday Expense Module B.",
+    "relevant_docs": [
+      "sec_soc2_audit_evidence_2025.pdf"
+    ],
+    "relevant_pages": [
+      14
+    ],
+    "relevant_chunk_ids": [
+      "sec_soc2_audit_evidence_2025.pdf_p14_c0"
+    ],
+    "relevance_explanation": "Calibration target strictly on untouched DOC-39 p.14.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "cal_type=answerable_exact_ref"
+  },
+  {
+    "id": "CAL-POS-07",
+    "query": "In FY2026 Capital & R&D Expenditure Guidelines Ref DOC-41-P16, which Audit Control ID and regional controller are listed?",
+    "category": "entity_numerical",
+    "expected_answer": "Under DOC-41-P16 (fin_annual_budget_fy2026.pdf p.16), Audit Control ID #04 applies with regional controller David Lindqvist via Workday Expense Module B.",
+    "relevant_docs": [
+      "fin_annual_budget_fy2026.pdf"
+    ],
+    "relevant_pages": [
+      16
+    ],
+    "relevant_chunk_ids": [
+      "fin_annual_budget_fy2026.pdf_p16_c0"
+    ],
+    "relevance_explanation": "Calibration target strictly on untouched DOC-41 p.16.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "cal_type=answerable_exact_ref"
+  },
+  {
+    "id": "CAL-POS-08",
+    "query": "Under Cross-Border VAT & Withholding Compliance Ref DOC-42-P18, which Audit Control ID and controller oversee cost-center variance?",
+    "category": "entity_numerical",
+    "expected_answer": "Under DOC-42-P18 (fin_quarterly_tax_compliance_2026.pdf p.18), Audit Control ID #18 applies with regional controller Elena Rostova via Workday Expense Module B.",
+    "relevant_docs": [
+      "fin_quarterly_tax_compliance_2026.pdf"
+    ],
+    "relevant_pages": [
+      18
+    ],
+    "relevant_chunk_ids": [
+      "fin_quarterly_tax_compliance_2026.pdf_p18_c0"
+    ],
+    "relevance_explanation": "Calibration target strictly on untouched DOC-42 p.18.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "cal_type=answerable_exact_ref"
+  },
+  {
+    "id": "CAL-SHORT-01",
+    "query": "DOC-26-P10 Audit Control ID controller",
+    "category": "keyword",
+    "expected_answer": "DOC-26-P10 specifies Audit Control ID #57 and controller Kenji Sato.",
+    "relevant_docs": [
+      "eng_release_2024_archive.pdf"
+    ],
+    "relevant_pages": [
+      10
+    ],
+    "relevant_chunk_ids": [
+      "eng_release_2024_archive.pdf_p10_c0"
+    ],
+    "relevance_explanation": "Short keyword calibration query on untouched DOC-26 p.10.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "cal_type=answerable_short"
+  },
+  {
+    "id": "CAL-SHORT-02",
+    "query": "DOC-33-P08 Promotion Cycle Audit Control",
+    "category": "keyword",
+    "expected_answer": "DOC-33-P08 specifies Audit Control ID #45 and controller Kenji Sato.",
+    "relevant_docs": [
+      "hr_performance_review_2026.pdf"
+    ],
+    "relevant_pages": [
+      8
+    ],
+    "relevant_chunk_ids": [
+      "hr_performance_review_2026.pdf_p8_c0"
+    ],
+    "relevance_explanation": "Short keyword calibration query on untouched DOC-33 p.8.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "cal_type=answerable_short"
+  },
+  {
+    "id": "CAL-SHORT-03",
+    "query": "DOC-40-P12 Endpoint DLP Audit Control",
+    "category": "keyword",
+    "expected_answer": "DOC-40-P12 specifies Audit Control ID #73 and controller David Lindqvist.",
+    "relevant_docs": [
+      "sec_endpoint_dlp_policy_2026.pdf"
+    ],
+    "relevant_pages": [
+      12
+    ],
+    "relevant_chunk_ids": [
+      "sec_endpoint_dlp_policy_2026.pdf_p12_c0"
+    ],
+    "relevance_explanation": "Short keyword calibration query on untouched DOC-40 p.12.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "cal_type=answerable_short"
+  },
+  {
+    "id": "CAL-SHORT-04",
+    "query": "DOC-45-P20 Vendor DPA controller",
+    "category": "keyword",
+    "expected_answer": "DOC-45-P20 specifies Audit Control ID #32 and controller David Lindqvist.",
+    "relevant_docs": [
+      "legal_vendor_dpa_template_2026.pdf"
+    ],
+    "relevant_pages": [
+      20
+    ],
+    "relevant_chunk_ids": [
+      "legal_vendor_dpa_template_2026.pdf_p20_c0"
+    ],
+    "relevance_explanation": "Short keyword calibration query on untouched DOC-45 p.20.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "cal_type=answerable_short"
+  },
+  {
+    "id": "CAL-SEM-01",
+    "query": "Which transport security protocol and symmetric encryption cipher must internal runbooks use?",
+    "category": "semantic",
+    "expected_answer": "Operational artifacts and runbooks must use TLS 1.3 transport and AES-256 storage isolation.",
+    "relevant_docs": [],
+    "relevant_pages": [],
+    "relevant_chunk_ids": [],
+    "relevance_explanation": "Pure paraphrase of Section X.2 present across untouched pages.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "cal_type=answerable_semantic"
+  },
+  {
+    "id": "CAL-SEM-02",
+    "query": "When are routine standing system maintenance windows scheduled during each fiscal period?",
+    "category": "semantic",
+    "expected_answer": "Standing maintenance windows run between 02:00 and 04:00 UTC on the third Sunday of each fiscal period.",
+    "relevant_docs": [],
+    "relevant_pages": [],
+    "relevant_chunk_ids": [],
+    "relevance_explanation": "Paraphrase of Section X.3 recurring maintenance window.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "cal_type=answerable_semantic"
+  },
+  {
+    "id": "CAL-SEM-03",
+    "query": "Where should personnel record cost-center budget tags before monthly financial closing?",
+    "category": "semantic",
+    "expected_answer": "Standard baseline budget tracking requires cost-center tagging inside Workday Expense Module B prior to end-of-month close.",
+    "relevant_docs": [],
+    "relevant_pages": [],
+    "relevant_chunk_ids": [],
+    "relevance_explanation": "Paraphrase of Section X.1 Workday tracking sentence.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "cal_type=answerable_semantic"
+  },
+  {
+    "id": "CAL-SEM-04",
+    "query": "Are engineering staff permitted to upload internal configuration schemas into unapproved external SaaS software?",
+    "category": "semantic",
+    "expected_answer": "Teams must never copy proprietary configuration schemas or personnel records into unvetted external third-party SaaS utilities.",
+    "relevant_docs": [],
+    "relevant_pages": [],
+    "relevant_chunk_ids": [],
+    "relevance_explanation": "Paraphrase of Section X.2 SaaS restriction.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "cal_type=answerable_semantic"
+  },
+  {
+    "id": "CAL-REV-01",
+    "query": "Under OpenTelemetry Manual Ref DOC-37-P10 Section 10.3 (Observability), what UTC maintenance window and Revision number apply?",
+    "category": "entity_numerical",
+    "expected_answer": "Revision 2026.3, queue priority Q3, batch 01 (eng_observability_telemetry_2026.pdf p.10).",
+    "relevant_docs": [
+      "eng_observability_telemetry_2026.pdf"
+    ],
+    "relevant_pages": [
+      10
+    ],
+    "relevant_chunk_ids": [
+      "eng_observability_telemetry_2026.pdf_p10_c1"
+    ],
+    "relevance_explanation": "Targets c1 section of untouched DOC-37 p.10.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "cal_type=answerable_c1"
+  },
+  {
+    "id": "CAL-REV-02",
+    "query": "In 2024 Archived Business Continuity Appendix Ref DOC-48-P12 Section 12.3, which queue priority and calendar batch apply?",
+    "category": "entity_numerical",
+    "expected_answer": "Revision 2024.1, queue priority Q2, batch 03 (eng_disaster_playbooks_2024_legacy.pdf p.12).",
+    "relevant_docs": [
+      "eng_disaster_playbooks_2024_legacy.pdf"
+    ],
+    "relevant_pages": [
+      12
+    ],
+    "relevant_chunk_ids": [
+      "eng_disaster_playbooks_2024_legacy.pdf_p12_c1"
+    ],
+    "relevance_explanation": "Targets c1 section of untouched DOC-48 p.12.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "cal_type=answerable_c1"
+  },
+  {
+    "id": "CAL-REV-03",
+    "query": "Under Promotion Cycle Ref DOC-33-P14 Section 14.3, what queue priority and hardware depreciation batch are specified?",
+    "category": "entity_numerical",
+    "expected_answer": "Revision 2026.3, queue priority Q4, batch 05 (hr_performance_review_2026.pdf p.14).",
+    "relevant_docs": [
+      "hr_performance_review_2026.pdf"
+    ],
+    "relevant_pages": [
+      14
+    ],
+    "relevant_chunk_ids": [
+      "hr_performance_review_2026.pdf_p14_c1"
+    ],
+    "relevance_explanation": "Targets c1 section of untouched DOC-33 p.14.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "cal_type=answerable_c1"
+  },
+  {
+    "id": "CAL-REV-04",
+    "query": "Under Standard Supplier DPA Ref DOC-45-P16 Section 16.3, what Revision number and calendar batch apply?",
+    "category": "entity_numerical",
+    "expected_answer": "Revision 2026.1, queue priority Q3, batch 07 (legal_vendor_dpa_template_2026.pdf p.16).",
+    "relevant_docs": [
+      "legal_vendor_dpa_template_2026.pdf"
+    ],
+    "relevant_pages": [
+      16
+    ],
+    "relevant_chunk_ids": [
+      "legal_vendor_dpa_template_2026.pdf_p16_c1"
+    ],
+    "relevance_explanation": "Targets c1 section of untouched DOC-45 p.16.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "cal_type=answerable_c1"
+  },
+  {
+    "id": "CAL-NM-01",
+    "query": "What monthly bicycle commuter leasing subsidy is offered at the London Bishopsgate office?",
+    "category": "no_answer",
+    "expected_answer": "I couldn't find this in the uploaded documents.",
+    "relevant_docs": [],
+    "relevant_pages": [],
+    "relevant_chunk_ids": [],
+    "relevance_explanation": "Disjoint calibration near-miss enterprise query absent from corpus.",
+    "chat_history": null,
+    "expected_short_circuit": true,
+    "notes": "cal_type=negative_near_miss"
+  },
+  {
+    "id": "CAL-NM-02",
+    "query": "What PostgreSQL 17 logical replication lag threshold triggers automatic slot failover in Aurora Cluster?",
+    "category": "no_answer",
+    "expected_answer": "I couldn't find this in the uploaded documents.",
+    "relevant_docs": [],
+    "relevant_pages": [],
+    "relevant_chunk_ids": [],
+    "relevance_explanation": "Disjoint calibration near-miss enterprise query absent from corpus.",
+    "chat_history": null,
+    "expected_short_circuit": true,
+    "notes": "cal_type=negative_near_miss"
+  },
+  {
+    "id": "CAL-NM-03",
+    "query": "How many months of paid sabbatical leave do Meridian engineers earn after five years of tenure?",
+    "category": "no_answer",
+    "expected_answer": "I couldn't find this in the uploaded documents.",
+    "relevant_docs": [],
+    "relevant_pages": [],
+    "relevant_chunk_ids": [],
+    "relevance_explanation": "Disjoint calibration near-miss enterprise query absent from corpus.",
+    "chat_history": null,
+    "expected_short_circuit": true,
+    "notes": "cal_type=negative_near_miss"
+  },
+  {
+    "id": "CAL-NM-04",
+    "query": "What annual biometric iris scanner maintenance fee is budgeted for Zurich Vault B?",
+    "category": "no_answer",
+    "expected_answer": "I couldn't find this in the uploaded documents.",
+    "relevant_docs": [],
+    "relevant_pages": [],
+    "relevant_chunk_ids": [],
+    "relevance_explanation": "Disjoint calibration near-miss enterprise query absent from corpus.",
+    "chat_history": null,
+    "expected_short_circuit": true,
+    "notes": "cal_type=negative_near_miss"
+  },
+  {
+    "id": "CAL-NM-05",
+    "query": "Which OpenTelemetry tail sampling percentage applies to payment webhook traces in staging?",
+    "category": "no_answer",
+    "expected_answer": "I couldn't find this in the uploaded documents.",
+    "relevant_docs": [],
+    "relevant_pages": [],
+    "relevant_chunk_ids": [],
+    "relevance_explanation": "Disjoint calibration near-miss enterprise query absent from corpus.",
+    "chat_history": null,
+    "expected_short_circuit": true,
+    "notes": "cal_type=negative_near_miss"
+  },
+  {
+    "id": "CAL-NM-06",
+    "query": "What daily breakfast allowance in BRL applies specifically to Sao Paulo airport transfers under LATAM Travel?",
+    "category": "no_answer",
+    "expected_answer": "I couldn't find this in the uploaded documents.",
+    "relevant_docs": [],
+    "relevant_pages": [],
+    "relevant_chunk_ids": [],
+    "relevance_explanation": "Disjoint calibration near-miss enterprise query absent from corpus.",
+    "chat_history": null,
+    "expected_short_circuit": true,
+    "notes": "cal_type=negative_near_miss"
+  },
+  {
+    "id": "CAL-NM-07",
+    "query": "Under Endpoint DLP, what Thunderbolt NVMe external drive write-speed cap applies to macOS laptops?",
+    "category": "no_answer",
+    "expected_answer": "I couldn't find this in the uploaded documents.",
+    "relevant_docs": [],
+    "relevant_pages": [],
+    "relevant_chunk_ids": [],
+    "relevance_explanation": "Disjoint calibration near-miss enterprise query absent from corpus.",
+    "chat_history": null,
+    "expected_short_circuit": true,
+    "notes": "cal_type=negative_near_miss"
+  },
+  {
+    "id": "CAL-NM-08",
+    "query": "What severance payout multiplier in weeks per year of service applies during organizational restructuring?",
+    "category": "no_answer",
+    "expected_answer": "I couldn't find this in the uploaded documents.",
+    "relevant_docs": [],
+    "relevant_pages": [],
+    "relevant_chunk_ids": [],
+    "relevance_explanation": "Disjoint calibration near-miss enterprise query absent from corpus.",
+    "chat_history": null,
+    "expected_short_circuit": true,
+    "notes": "cal_type=negative_near_miss"
+  },
+  {
+    "id": "CAL-NM-09",
+    "query": "Which external audit firm signed the 2025 SOC 2 Type II attestation letter and what hourly partner fee applied?",
+    "category": "no_answer",
+    "expected_answer": "I couldn't find this in the uploaded documents.",
+    "relevant_docs": [],
+    "relevant_pages": [],
+    "relevant_chunk_ids": [],
+    "relevance_explanation": "Disjoint calibration near-miss enterprise query absent from corpus.",
+    "chat_history": null,
+    "expected_short_circuit": true,
+    "notes": "cal_type=negative_near_miss"
+  },
+  {
+    "id": "CAL-NM-10",
+    "query": "What rooftop helipad landing clearance weight limit in kilograms applies at Austin HQ Building 4?",
+    "category": "no_answer",
+    "expected_answer": "I couldn't find this in the uploaded documents.",
+    "relevant_docs": [],
+    "relevant_pages": [],
+    "relevant_chunk_ids": [],
+    "relevance_explanation": "Disjoint calibration near-miss enterprise query absent from corpus.",
+    "chat_history": null,
+    "expected_short_circuit": true,
+    "notes": "cal_type=negative_near_miss"
+  },
+  {
+    "id": "CAL-OOD-01",
+    "query": "What flour hydration ratio and bulk fermentation duration are optimal for country sourdough loaves?",
+    "category": "no_answer",
+    "expected_answer": "I couldn't find this in the uploaded documents.",
+    "relevant_docs": [],
+    "relevant_pages": [],
+    "relevant_chunk_ids": [],
+    "relevance_explanation": "Disjoint calibration out-of-domain query.",
+    "chat_history": null,
+    "expected_short_circuit": true,
+    "notes": "cal_type=negative_ood"
+  },
+  {
+    "id": "CAL-OOD-02",
+    "query": "How many cervical vertebrae did the Late Jurassic sauropod Diplodocus carnegii possess?",
+    "category": "no_answer",
+    "expected_answer": "I couldn't find this in the uploaded documents.",
+    "relevant_docs": [],
+    "relevant_pages": [],
+    "relevant_chunk_ids": [],
+    "relevance_explanation": "Disjoint calibration out-of-domain query.",
+    "chat_history": null,
+    "expected_short_circuit": true,
+    "notes": "cal_type=negative_ood"
+  },
+  {
+    "id": "CAL-OOD-03",
+    "query": "How does shallow-water acoustics attenuate side-scan sonar resolution over basaltic reefs?",
+    "category": "no_answer",
+    "expected_answer": "I couldn't find this in the uploaded documents.",
+    "relevant_docs": [],
+    "relevant_pages": [],
+    "relevant_chunk_ids": [],
+    "relevance_explanation": "Disjoint calibration out-of-domain query.",
+    "chat_history": null,
+    "expected_short_circuit": true,
+    "notes": "cal_type=negative_ood"
+  },
+  {
+    "id": "CAL-OOD-04",
+    "query": "What treble string tension in Newtons is used on a 17th-century Flemish double-manual harpsichord?",
+    "category": "no_answer",
+    "expected_answer": "I couldn't find this in the uploaded documents.",
+    "relevant_docs": [],
+    "relevant_pages": [],
+    "relevant_chunk_ids": [],
+    "relevance_explanation": "Disjoint calibration out-of-domain query.",
+    "chat_history": null,
+    "expected_short_circuit": true,
+    "notes": "cal_type=negative_ood"
+  },
+  {
+    "id": "CAL-OOD-05",
+    "query": "Which soil pH range produces deep indigo anthocyanin blooms in Hydrangea macrophylla?",
+    "category": "no_answer",
+    "expected_answer": "I couldn't find this in the uploaded documents.",
+    "relevant_docs": [],
+    "relevant_pages": [],
+    "relevant_chunk_ids": [],
+    "relevance_explanation": "Disjoint calibration out-of-domain query.",
+    "chat_history": null,
+    "expected_short_circuit": true,
+    "notes": "cal_type=negative_ood"
+  },
+  {
+    "id": "CAL-OOD-06",
+    "query": "How does a rotary Wankel engine apex seal sustain trochoidal compression at high RPM?",
+    "category": "no_answer",
+    "expected_answer": "I couldn't find this in the uploaded documents.",
+    "relevant_docs": [],
+    "relevant_pages": [],
+    "relevant_chunk_ids": [],
+    "relevance_explanation": "Disjoint calibration out-of-domain query.",
+    "chat_history": null,
+    "expected_short_circuit": true,
+    "notes": "cal_type=negative_ood"
+  }
+]

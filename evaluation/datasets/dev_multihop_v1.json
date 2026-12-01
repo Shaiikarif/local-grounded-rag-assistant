@@ -1,0 +1,583 @@
+[
+  {
+    "id": "DEV-MHOP-01",
+    "query": "For teams running quantized 3B LLM testing on Track A 4GB VRAM workstations, which governance tier applies and what are its disaster recovery RTO and RPO SLAs?",
+    "category": "multi_document",
+    "expected_answer": "Track A 4GB VRAM LLM testing falls under Tier-2 Architecture Review Governance, which requires disaster recovery within 6 hours RTO and 30 minutes RPO.",
+    "relevant_docs": [
+      "eng_workstation_specs_2026.pdf",
+      "sec_incident_response_2026.pdf"
+    ],
+    "relevant_pages": [
+      3,
+      4
+    ],
+    "relevant_chunk_ids": [
+      "eng_workstation_specs_2026.pdf_p3_c1",
+      "sec_incident_response_2026.pdf_p4_c0"
+    ],
+    "relevance_explanation": "Hop 1 links Track A testing to Tier-2 Governance; Hop 2 gives Tier-2 6h RTO / 30m RPO.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "archetype=multi_hop"
+  },
+  {
+    "id": "DEV-MHOP-02",
+    "query": "Project Apollo runs inside which cloud cluster region, and which failover region, port, and mTLS rotation interval govern that cluster?",
+    "category": "multi_document",
+    "expected_answer": "Project Apollo runs in Aurora Cluster Region us-east-a ($4,200 budget, led by Kenji Sato), which fails over to us-central-b on gRPC port 9443 with 45-day mTLS certificate rotation.",
+    "relevant_docs": [
+      "project_apollo_charter.pdf",
+      "aurora_cluster_operations.pdf"
+    ],
+    "relevant_pages": [
+      2,
+      3
+    ],
+    "relevant_chunk_ids": [
+      "project_apollo_charter.pdf_p2_c0",
+      "aurora_cluster_operations.pdf_p3_c1"
+    ],
+    "relevance_explanation": "Hop 1 links Project Apollo to Aurora Cluster us-east-a; Hop 2 gives failover region us-central-b, port 9443, 45d rotation.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "archetype=multi_hop"
+  },
+  {
+    "id": "DEV-MHOP-03",
+    "query": "Which Vault Storage Profile does Project Borealis use, and what hardware security module level and quorum rule govern that profile?",
+    "category": "multi_document",
+    "expected_answer": "Project Borealis uses Vault Storage Profile V-900 (MCS-409), which requires FIPS 140-3 Level 3 HSMs with 3 of 5 Security Council quorum recovery.",
+    "relevant_docs": [
+      "project_borealis_charter.pdf",
+      "vault_storage_compliance_2026.pdf"
+    ],
+    "relevant_pages": [
+      9,
+      11
+    ],
+    "relevant_chunk_ids": [
+      "project_borealis_charter.pdf_p9_c1",
+      "vault_storage_compliance_2026.pdf_p11_c1"
+    ],
+    "relevance_explanation": "Hop 1 links Project Borealis to Profile V-900; Hop 2 specifies FIPS 140-3 Level 3 and 3-of-5 quorum.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "archetype=multi_hop"
+  },
+  {
+    "id": "DEV-MHOP-04",
+    "query": "Project Cobalt uses which message bus cluster, and what dead-letter retention window, broker port, and TLS rotation schedule apply to it?",
+    "category": "multi_document",
+    "expected_answer": "Project Cobalt uses Vortex-MB9 (led by David Lindqvist), which retains dead-letter queues for 14 days on port 5671 and rotates TLS certificates every 30 days.",
+    "relevant_docs": [
+      "project_cobalt_charter.pdf",
+      "vortex_cluster_operations.pdf"
+    ],
+    "relevant_pages": [
+      10,
+      13
+    ],
+    "relevant_chunk_ids": [
+      "project_cobalt_charter.pdf_p10_c0",
+      "vortex_cluster_operations.pdf_p13_c1"
+    ],
+    "relevance_explanation": "Hop 1 identifies Vortex-MB9 for Project Cobalt; Hop 2 gives 14d DLQ, port 5671, 30d TLS rotation.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "archetype=multi_hop"
+  },
+  {
+    "id": "DEV-MHOP-05",
+    "query": "Project Delta deploys ML-KEM-768 across which Gateway Group, and what are that gateway group's handshake rate limit and upstream read timeout?",
+    "category": "multi_document",
+    "expected_answer": "Project Delta deploys ML-KEM-768 on Edge-GW-Alpha (starting 2026-09-01), which caps TLS handshakes at 4,500 req/s per POP and enforces a 12-second upstream read timeout.",
+    "relevant_docs": [
+      "project_delta_roadmap.pdf",
+      "eng_edge_gateway_operations_2026.pdf"
+    ],
+    "relevant_pages": [
+      16,
+      29
+    ],
+    "relevant_chunk_ids": [
+      "project_delta_roadmap.pdf_p16_c0",
+      "eng_edge_gateway_operations_2026.pdf_p29_c1"
+    ],
+    "relevance_explanation": "Hop 1 connects Project Delta to Edge-GW-Alpha; Hop 2 gives 4,500 req/s and 12s timeout.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "archetype=multi_hop"
+  },
+  {
+    "id": "DEV-MHOP-06",
+    "query": "How much is the WELL-Q26 quarterly/annual wellness allowance, and within how many calendar days must WELL-Q26 claims be submitted after quarter close?",
+    "category": "multi_document",
+    "expected_answer": "The WELL-Q26 wellness allowance provides $225 per quarter ($900 annually), and claims must be submitted within 45 calendar days following quarter close in the Meridian Expense Mobile App.",
+    "relevant_docs": [
+      "hr_wellness_equity_2026.pdf",
+      "project_helios_charter.pdf"
+    ],
+    "relevant_pages": [
+      24,
+      38
+    ],
+    "relevant_chunk_ids": [
+      "hr_wellness_equity_2026.pdf_p24_c0",
+      "project_helios_charter.pdf_p38_c0"
+    ],
+    "relevance_explanation": "Hop 1 gives $225/quarter ($900/yr) for WELL-Q26; Hop 2 gives the 45-day claim deadline.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "archetype=multi_hop"
+  },
+  {
+    "id": "DEV-ENT-01",
+    "query": "In the 2026 Medical Plan comparison, what are the individual deductibles for the Bronze HSA, Silver PPO, and Gold Executive PPO plans respectively?",
+    "category": "entity_numerical",
+    "expected_answer": "In 2026, the Bronze HSA deductible is $3,200, Silver PPO is $1,100, and Gold Executive PPO is $450.",
+    "relevant_docs": [
+      "hr_benefits_plans_2026.pdf"
+    ],
+    "relevant_pages": [
+      2
+    ],
+    "relevant_chunk_ids": [
+      "hr_benefits_plans_2026.pdf_p2_c0"
+    ],
+    "relevance_explanation": "Same paragraph lists Bronze ($3,200), Silver ($1,100), and Gold ($450).",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "archetype=entity_value"
+  },
+  {
+    "id": "DEV-ENT-02",
+    "query": "Compare the GPU model, VRAM, and system RAM for Track A Mobile Developer Laptops versus Track B Systems Research Workstations.",
+    "category": "entity_numerical",
+    "expected_answer": "Track A Laptops include an NVIDIA RTX 3050 (4GB VRAM) with 16 GB RAM, whereas Track B Workstations include an NVIDIA RTX 4070 (12GB VRAM) with 64 GB RAM.",
+    "relevant_docs": [
+      "eng_workstation_specs_2026.pdf"
+    ],
+    "relevant_pages": [
+      2
+    ],
+    "relevant_chunk_ids": [
+      "eng_workstation_specs_2026.pdf_p2_c0"
+    ],
+    "relevance_explanation": "Workstation matrix differentiates Track A (RTX 3050 / 4GB / 16GB) and Track B (RTX 4070 / 12GB / 64GB).",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "archetype=entity_value"
+  },
+  {
+    "id": "DEV-NUM-01",
+    "query": "On what effective date does the 2026 US home office setup stipend take effect, and what are the home office vs relocation lodging dollar caps?",
+    "category": "entity_numerical",
+    "expected_answer": "Effective 2026-04-15, full-time US engineers receive $2,150 USD for home office setup while temporary relocation lodging is capped at $3,400 USD.",
+    "relevant_docs": [
+      "hr_remote_work_us_2026.pdf"
+    ],
+    "relevant_pages": [
+      4
+    ],
+    "relevant_chunk_ids": [
+      "hr_remote_work_us_2026.pdf_p4_c0"
+    ],
+    "relevance_explanation": "US remote policy p.4 holds exact date 2026-04-15 and caps $2,150 / $3,400.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "archetype=numeric_date"
+  },
+  {
+    "id": "DEV-NUM-02",
+    "query": "As of March 1, 2026, what are the purchase order approval dollar limits for Engineering Managers, VP of Engineering, and CFO?",
+    "category": "entity_numerical",
+    "expected_answer": "Effective March 1, 2026, Engineering Managers approve up to $15,000, VP of Engineering approves $15,001 to $85,000, and amounts above $85,000 require CFO approval.",
+    "relevant_docs": [
+      "fin_procurement_charter_2026.pdf"
+    ],
+    "relevant_pages": [
+      2
+    ],
+    "relevant_chunk_ids": [
+      "fin_procurement_charter_2026.pdf_p2_c0"
+    ],
+    "relevance_explanation": "Procurement charter p.2 defines $15k, $85k tiers effective March 1, 2026.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "archetype=numeric_date"
+  },
+  {
+    "id": "DEV-DISC-01",
+    "query": "Specifically for EMEA remote engineers in 2026 (not US or APAC), what are the Core Collaboration Hours and annual ergonomic allowance?",
+    "category": "ambiguous",
+    "expected_answer": "EMEA remote engineers maintain Core Collaboration Hours from 09:00 to 14:00 CET Monday through Friday and receive an annual EUR 1,750 ergonomic allowance.",
+    "relevant_docs": [
+      "hr_remote_work_emea_2026.pdf"
+    ],
+    "relevant_pages": [
+      2
+    ],
+    "relevant_chunk_ids": [
+      "hr_remote_work_emea_2026.pdf_p2_c0"
+    ],
+    "relevance_explanation": "Discriminates EMEA 2026 policy (09:00-14:00 CET, EUR 1,750) from US and APAC policies.",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "archetype=similar_doc_discrimination"
+  },
+  {
+    "id": "DEV-DISC-02",
+    "query": "Under the superseded 2024 US corporate travel schedule specifically, what were the daily domestic meal per-diem and New York/San Francisco hotel cap?",
+    "category": "ambiguous",
+    "expected_answer": "Under the archived 2024 US travel schedule, daily domestic meals were $68 USD and nightly hotels in New York or San Francisco were capped at $275 USD.",
+    "relevant_docs": [
+      "hr_travel_policy_us_2024_legacy.pdf"
+    ],
+    "relevant_pages": [
+      3
+    ],
+    "relevant_chunk_ids": [
+      "hr_travel_policy_us_2024_legacy.pdf_p3_c1"
+    ],
+    "relevance_explanation": "Discriminates archived 2024 US travel ($68/$275) from active 2026 ($92/$365).",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "archetype=similar_doc_discrimination"
+  },
+  {
+    "id": "DEV-DISC-03",
+    "query": "Under the currently active 2026 US corporate travel policy (effective January 1, 2026), what are the domestic meal per-diem and Tier-A hotel cap?",
+    "category": "ambiguous",
+    "expected_answer": "Effective January 1, 2026, active US travel caps daily meals at $92 USD and Tier-A nightly hotel lodging (New York/San Francisco) at $365 USD.",
+    "relevant_docs": [
+      "hr_travel_policy_us_2026.pdf"
+    ],
+    "relevant_pages": [
+      3
+    ],
+    "relevant_chunk_ids": [
+      "hr_travel_policy_us_2026.pdf_p3_c1"
+    ],
+    "relevance_explanation": "Discriminates active 2026 travel ($92/$365) from superseded 2024 ($68/$275).",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "archetype=similar_doc_discrimination"
+  },
+  {
+    "id": "DEV-DISC-05",
+    "query": "In the historical 2025 Benefits Guide specifically (before the 2026 increases), what were the Bronze HSA deductible, Silver PPO deductible, and 401(k) match percentage?",
+    "category": "ambiguous",
+    "expected_answer": "In plan year 2025, Bronze HSA had a $2,900 deductible, Silver PPO had a $950 deductible, and 401(k) employer match was capped at 4% of salary.",
+    "relevant_docs": [
+      "hr_benefits_plans_2025_archived.pdf"
+    ],
+    "relevant_pages": [
+      5
+    ],
+    "relevant_chunk_ids": [
+      "hr_benefits_plans_2025_archived.pdf_p5_c1"
+    ],
+    "relevance_explanation": "Discriminates 2025 historical ($2,900/$950/4%) from 2026 ($3,200/$1,100/6%).",
+    "chat_history": null,
+    "expected_short_circuit": false,
+    "notes": "archetype=similar_doc_discrimination"
+  },
+  {
+    "id": "DEV-CONV-01",
+    "query": "Within how many hours must new hires enroll them after account activation?",
+    "category": "conversational_follow_up",
+    "expected_answer": "New hires must enroll their FIDO2 hardware security keys within 48 hours of account activation.",
+    "relevant_docs": [
+      "hr_onboarding_checklist_2026.pdf"
+    ],
+    "relevant_pages": [
+      4
+    ],
+    "relevant_chunk_ids": [
+      "hr_onboarding_checklist_2026.pdf_p4_c0"
+    ],
+    "relevance_explanation": "Follow-up pronoun 'them' resolves to FIDO2 hardware security keys (48 hours).",
+    "chat_history": [
+      {
+        "role": "user",
+        "content": "What hardware security keys do newly onboarded Meridian engineers receive?"
+      },
+      {
+        "role": "assistant",
+        "content": "Every incoming engineer receives two FIDO2 security keys (a USB-C 5C Nano and backup USB-A key) [hr_onboarding_checklist_2026.pdf, p.4]."
+      }
+    ],
+    "expected_short_circuit": false,
+    "notes": "archetype=conversational_follow_up"
+  },
+  {
+    "id": "DEV-CONV-02",
+    "query": "How often does that cluster rotate broker TLS leaf certificates?",
+    "category": "conversational_follow_up",
+    "expected_answer": "Vortex-MB9 rotates broker TLS leaf certificates every 30 days (with 14-day DLQ retention on port 5671).",
+    "relevant_docs": [
+      "vortex_cluster_operations.pdf"
+    ],
+    "relevant_pages": [
+      13
+    ],
+    "relevant_chunk_ids": [
+      "vortex_cluster_operations.pdf_p13_c1"
+    ],
+    "relevance_explanation": "Follow-up 'that cluster' resolves to Message Bus Cluster Vortex-MB9 (30 days).",
+    "chat_history": [
+      {
+        "role": "user",
+        "content": "Which message bus cluster does Project Cobalt use?"
+      },
+      {
+        "role": "assistant",
+        "content": "Project Cobalt uses Message Bus Cluster Vortex-MB9 [project_cobalt_charter.pdf, p.10]."
+      }
+    ],
+    "expected_short_circuit": false,
+    "notes": "archetype=conversational_follow_up"
+  },
+  {
+    "id": "DEV-CONV-03",
+    "query": "What monthly cloud reserve budget and lead Program Director are assigned to it?",
+    "category": "conversational_follow_up",
+    "expected_answer": "Project Apollo is led by Program Director Kenji Sato and has a $4,200 monthly cloud reserve budget.",
+    "relevant_docs": [
+      "project_apollo_charter.pdf"
+    ],
+    "relevant_pages": [
+      2
+    ],
+    "relevant_chunk_ids": [
+      "project_apollo_charter.pdf_p2_c0"
+    ],
+    "relevance_explanation": "Pronoun 'it' resolves to Project Apollo (Kenji Sato, $4,200).",
+    "chat_history": [
+      {
+        "role": "user",
+        "content": "Tell me about Project Apollo's cloud region."
+      },
+      {
+        "role": "assistant",
+        "content": "Project Apollo is an internal telemetry platform hosted inside Aurora Cluster Region us-east-a [project_apollo_charter.pdf, p.2]."
+      }
+    ],
+    "expected_short_circuit": false,
+    "notes": "archetype=conversational_follow_up"
+  },
+  {
+    "id": "DEV-CONV-04",
+    "query": "Which backup generator capacity powers that campus?",
+    "category": "conversational_follow_up",
+    "expected_answer": "The Bangalore Outer Ring Road campus operates dual 1.2 MW UPS backup generators.",
+    "relevant_docs": [
+      "ops_bangalore_facilities_2026.pdf"
+    ],
+    "relevant_pages": [
+      35
+    ],
+    "relevant_chunk_ids": [
+      "ops_bangalore_facilities_2026.pdf_p35_c1"
+    ],
+    "relevance_explanation": "Follow-up 'that campus' resolves to Bangalore Outer Ring Road campus (dual 1.2 MW).",
+    "chat_history": [
+      {
+        "role": "user",
+        "content": "When do the commuter shuttles start at the Bangalore campus?"
+      },
+      {
+        "role": "assistant",
+        "content": "Meridian Bangalore Outer Ring Road Hub operates 14 electric shuttles starting at 07:15 IST [ops_bangalore_facilities_2026.pdf, p.35]."
+      }
+    ],
+    "expected_short_circuit": false,
+    "notes": "archetype=conversational_follow_up"
+  },
+  {
+    "id": "DEV-CONV-05",
+    "query": "What is his phone extension and SLA acknowledgment window?",
+    "category": "conversational_follow_up",
+    "expected_answer": "Marcus Vance responds to Sev-2 High alerts within 45 minutes at extension 8844.",
+    "relevant_docs": [
+      "sec_incident_response_2026.pdf"
+    ],
+    "relevant_pages": [
+      2
+    ],
+    "relevant_chunk_ids": [
+      "sec_incident_response_2026.pdf_p2_c0"
+    ],
+    "relevance_explanation": "Pronoun 'his' resolves to Marcus Vance (45 minutes, ext. 8844).",
+    "chat_history": [
+      {
+        "role": "user",
+        "content": "Who is the Deputy Lead handling Sev-2 High security alerts in 2026?"
+      },
+      {
+        "role": "assistant",
+        "content": "Sev-2 High alerts route to Deputy Lead Marcus Vance [sec_incident_response_2026.pdf, p.2]."
+      }
+    ],
+    "expected_short_circuit": false,
+    "notes": "archetype=conversational_follow_up"
+  },
+  {
+    "id": "DEV-CONV-06",
+    "query": "How many consecutive weeks of paid leave and backup childcare reimbursement do caregivers get under it?",
+    "category": "conversational_follow_up",
+    "expected_answer": "Caregivers receive 18 consecutive weeks at 100% base salary plus up to $2,500 emergency backup childcare reimbursement annually.",
+    "relevant_docs": [
+      "hr_parental_leave_global_2026.pdf"
+    ],
+    "relevant_pages": [
+      12
+    ],
+    "relevant_chunk_ids": [
+      "hr_parental_leave_global_2026.pdf_p12_c0"
+    ],
+    "relevance_explanation": "Pronoun 'it' resolves to Global Caregiver & Adoption Leave Benefit (18 weeks, $2,500).",
+    "chat_history": [
+      {
+        "role": "user",
+        "content": "Summarize Meridian's 2026 Global Caregiver & Adoption Leave Benefit."
+      },
+      {
+        "role": "assistant",
+        "content": "Meridian provides a 2026 Global Caregiver & Adoption Leave policy covering primary and secondary caregivers [hr_parental_leave_global_2026.pdf, p.12]."
+      }
+    ],
+    "expected_short_circuit": false,
+    "notes": "archetype=conversational_follow_up"
+  },
+  {
+    "id": "DEV-NEW-MHOP-01",
+    "query": "Compare the 2026 Core Collaboration Hours across US, EMEA, and APAC remote engineering policies.",
+    "category": "multi_document",
+    "expected_answer": "US: 10:30 AM-3:30 PM EST Mon-Thu; EMEA: 10:00 AM-3:00 PM CET Mon-Thu; APAC: 10:00 AM-3:00 PM JST/SGT.",
+    "relevant_docs": [
+      "hr_remote_work_us_2026.pdf",
+      "hr_remote_work_emea_2026.pdf",
+      "hr_remote_work_apac_2026.pdf"
+    ],
+    "relevant_pages": [
+      2,
+      7
+    ],
+    "relevant_chunk_ids": [
+      "hr_remote_work_us_2026.pdf_p2_c0",
+      "hr_remote_work_emea_2026.pdf_p2_c0",
+      "hr_remote_work_apac_2026.pdf_p7_c1"
+    ],
+    "relevance_explanation": "Requires retrieving 3 separate regional remote work policy documents (US, EMEA, APAC).",
+    "chat_history": [],
+    "expected_short_circuit": false,
+    "notes": "archetype:multi_hop; 3-document comparison"
+  },
+  {
+    "id": "DEV-NEW-MHOP-02",
+    "query": "What is the 2026 US domestic meal per-diem allowance compared to the superseded 2024 schedule?",
+    "category": "multi_document",
+    "expected_answer": "In 2026, the US domestic meal per-diem allowance is $92 USD, compared to $75 USD under the superseded 2024 schedule.",
+    "relevant_docs": [
+      "hr_travel_policy_us_2026.pdf",
+      "hr_travel_policy_us_2024_legacy.pdf"
+    ],
+    "relevant_pages": [
+      3
+    ],
+    "relevant_chunk_ids": [
+      "hr_travel_policy_us_2026.pdf_p3_c1",
+      "hr_travel_policy_us_2024_legacy.pdf_p3_c1"
+    ],
+    "relevance_explanation": "Requires retrieving both the active 2026 travel policy and the archived 2024 travel policy.",
+    "chat_history": [],
+    "expected_short_circuit": false,
+    "notes": "archetype:multi_hop; temporal policy comparison"
+  },
+  {
+    "id": "DEV-NEW-MHOP-03",
+    "query": "What are the 2026 Bronze HSA Plan annual deductible and the 401(k) employer match cap, and what is the 2025 historical Bronze HSA deductible?",
+    "category": "multi_document",
+    "expected_answer": "2026 Bronze HSA deductible is $3,200, 401(k) match is 100% up to 6% of base salary, and 2025 Bronze HSA deductible was $3,000.",
+    "relevant_docs": [
+      "hr_benefits_plans_2026.pdf",
+      "hr_benefits_plans_2025_archived.pdf"
+    ],
+    "relevant_pages": [
+      2,
+      4,
+      5
+    ],
+    "relevant_chunk_ids": [
+      "hr_benefits_plans_2026.pdf_p2_c0",
+      "hr_benefits_plans_2026.pdf_p4_c0",
+      "hr_benefits_plans_2025_archived.pdf_p5_c1"
+    ],
+    "relevance_explanation": "Requires 3 chunks across 2 benefits documents (2026 p2, 2026 p4, 2025 archived p5).",
+    "chat_history": [],
+    "expected_short_circuit": false,
+    "notes": "archetype:multi_hop; 3-chunk multi-facet"
+  },
+  {
+    "id": "DEV-NEW-MHOP-04",
+    "query": "For teams running local air-gapped RAG on Track A 4GB VRAM laptops, what local embedding model and LLM are approved under the 2026 AI policy?",
+    "category": "multi_document",
+    "expected_answer": "Track A laptops have 4GB VRAM (RTX 3050); the approved air-gapped local stack is BAAI/bge-small-en-v1.5 and llama3.2:3b.",
+    "relevant_docs": [
+      "eng_workstation_specs_2026.pdf",
+      "sec_vendor_cloud_ai_2026.pdf"
+    ],
+    "relevant_pages": [
+      2,
+      6
+    ],
+    "relevant_chunk_ids": [
+      "eng_workstation_specs_2026.pdf_p2_c0",
+      "sec_vendor_cloud_ai_2026.pdf_p6_c0"
+    ],
+    "relevance_explanation": "Requires combining workstation hardware specs and air-gapped local AI policy.",
+    "chat_history": [],
+    "expected_short_circuit": false,
+    "notes": "archetype:multi_hop; cross-doc engineering/security"
+  },
+  {
+    "id": "DEV-NEW-PART-01",
+    "query": "What is the Platinum Tier software vendor uptime SLA, and what is the Gold Tier vendor penalty rebate percentage?",
+    "category": "entity_numerical",
+    "expected_answer": "Platinum Tier requires 99.95% uptime SLA (credit trigger); Gold Tier penalty rebate percentage is not documented.",
+    "relevant_docs": [
+      "fin_vendor_sla_tiers_2026.pdf"
+    ],
+    "relevant_pages": [
+      8
+    ],
+    "relevant_chunk_ids": [
+      "fin_vendor_sla_tiers_2026.pdf_p8_c0"
+    ],
+    "relevance_explanation": "Partially answerable: Platinum SLA is in fin_vendor_sla_tiers_2026.pdf p8, Gold Tier is absent.",
+    "chat_history": [],
+    "expected_short_circuit": false,
+    "notes": "archetype:partially_answerable"
+  },
+  {
+    "id": "DEV-NEW-PART-02",
+    "query": "What is the HQ visitor badge expiration policy in Austin, and what is the monthly parking subsidy for Austin contractors?",
+    "category": "entity_numerical",
+    "expected_answer": "Austin HQ visitor badge policy is documented in ops_facilities_hq_2026.pdf p2; contractor parking subsidy is not in the corpus.",
+    "relevant_docs": [
+      "ops_facilities_hq_2026.pdf"
+    ],
+    "relevant_pages": [
+      2
+    ],
+    "relevant_chunk_ids": [
+      "ops_facilities_hq_2026.pdf_p2_c0"
+    ],
+    "relevance_explanation": "Partially answerable: HQ visitor policy exists, contractor parking subsidy is absent.",
+    "chat_history": [],
+    "expected_short_circuit": false,
+    "notes": "archetype:partially_answerable"
+  }
+]

@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+
+# Environment variables, secrets & temp files
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.tmp
+
+# Project persistent runtime data & local backups
+data/
+chroma_db/
+chroma_db_backup/
+backups/
+
+# Local scratch scripts & empty leftover dirs
+scratch/
+eval/
+
+# Historical internal phase reports & generated evaluation outputs (keep evaluation/datasets/*.json tracked)
+/PHASE_*.md
+evaluation/results/
+evaluation/reports/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+Desktop.ini
+
+# Testing & logs
+.pytest_cache/
+htmlcov/
+.coverage
+*.log
+*.bak
+
+# Local HuggingFace/model caches if placed in repo
+.cache/
+models/

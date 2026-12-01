@@ -1,0 +1,1167 @@
+{
+  "total_pdfs": 48,
+  "total_pages": 1008,
+  "total_chunks": 2016,
+  "documents": [
+    {
+      "doc_id": "DOC-01",
+      "filename": "hr_remote_work_us_2026.pdf",
+      "wave": 1,
+      "category": "hr_policies",
+      "num_pages": 5,
+      "chunks_count": 10,
+      "file_size_bytes": 9096,
+      "doc_hash": "2afb7cb9c8f5710432d60c3293fbd5993100a4ed2334a9637140d57c36f0fe3a",
+      "ingest_ms": 432.78
+    },
+    {
+      "doc_id": "DOC-02",
+      "filename": "hr_remote_work_emea_2026.pdf",
+      "wave": 1,
+      "category": "hr_policies",
+      "num_pages": 5,
+      "chunks_count": 10,
+      "file_size_bytes": 8914,
+      "doc_hash": "cfa1d2740dafc27567b041d70f3fa60eaeef03a4a3619aa1b74ea9175a0ac2fe",
+      "ingest_ms": 456.92
+    },
+    {
+      "doc_id": "DOC-03",
+      "filename": "hr_travel_policy_us_2024_legacy.pdf",
+      "wave": 1,
+      "category": "hr_policies",
+      "num_pages": 5,
+      "chunks_count": 10,
+      "file_size_bytes": 8949,
+      "doc_hash": "5b5a9a7bb20a3f2c4213111425d1a187794f2fde554abdd76566ec2e2845f2a8",
+      "ingest_ms": 439.84
+    },
+    {
+      "doc_id": "DOC-04",
+      "filename": "hr_travel_policy_us_2026.pdf",
+      "wave": 1,
+      "category": "hr_policies",
+      "num_pages": 5,
+      "chunks_count": 10,
+      "file_size_bytes": 8917,
+      "doc_hash": "ace7981a2ef27c2cb50f69e89dcf5960f88bbf54791da541350eef243f4f8f7c",
+      "ingest_ms": 429.65
+    },
+    {
+      "doc_id": "DOC-05",
+      "filename": "hr_benefits_plans_2026.pdf",
+      "wave": 1,
+      "category": "benefits",
+      "num_pages": 5,
+      "chunks_count": 10,
+      "file_size_bytes": 9021,
+      "doc_hash": "f627dcd78ddcbbafaf26a2cd7f6c9e836355788c72ed2bc8ee595e872ca9b4f5",
+      "ingest_ms": 442.83
+    },
+    {
+      "doc_id": "DOC-06",
+      "filename": "eng_workstation_specs_2026.pdf",
+      "wave": 1,
+      "category": "engineering",
+      "num_pages": 4,
+      "chunks_count": 8,
+      "file_size_bytes": 7363,
+      "doc_hash": "1bfa0fe41557e5d60749228683e2917590c4f58d2a00bb18e74b2c749ccfe854",
+      "ingest_ms": 430.17
+    },
+    {
+      "doc_id": "DOC-07",
+      "filename": "sec_incident_response_2026.pdf",
+      "wave": 1,
+      "category": "security",
+      "num_pages": 5,
+      "chunks_count": 10,
+      "file_size_bytes": 9094,
+      "doc_hash": "192360df0b464fd1dbc0038f640db8923526ab09e44f09aae15c0c209f8799a4",
+      "ingest_ms": 509.59
+    },
+    {
+      "doc_id": "DOC-08",
+      "filename": "fin_procurement_charter_2026.pdf",
+      "wave": 1,
+      "category": "finance",
+      "num_pages": 4,
+      "chunks_count": 8,
+      "file_size_bytes": 7195,
+      "doc_hash": "e47eddccb1f99cdc18686417708f9c42bc5dbd7074ca28b9a0f1adf1f55c043a",
+      "ingest_ms": 411.77
+    },
+    {
+      "doc_id": "DOC-09",
+      "filename": "project_apollo_charter.pdf",
+      "wave": 1,
+      "category": "projects",
+      "num_pages": 4,
+      "chunks_count": 8,
+      "file_size_bytes": 7188,
+      "doc_hash": "025a8e45eed7331ec54728960e7b335e9f6f25a4ee14f0896ec49f6de98be3c4",
+      "ingest_ms": 334.66
+    },
+    {
+      "doc_id": "DOC-10",
+      "filename": "aurora_cluster_operations.pdf",
+      "wave": 1,
+      "category": "engineering",
+      "num_pages": 4,
+      "chunks_count": 8,
+      "file_size_bytes": 7127,
+      "doc_hash": "bcd0de563057fd8bace29aee15db0a7e165c2331b72630af44517321aea68441",
+      "ingest_ms": 359.69
+    },
+    {
+      "doc_id": "DOC-11",
+      "filename": "legal_data_retention_eu_2026.pdf",
+      "wave": 1,
+      "category": "legal",
+      "num_pages": 4,
+      "chunks_count": 8,
+      "file_size_bytes": 7216,
+      "doc_hash": "099d2b95345e1c2724fc841327006da7064f4b86044b065f94d717813e25cc57",
+      "ingest_ms": 406.61
+    },
+    {
+      "doc_id": "DOC-12",
+      "filename": "ops_facilities_hq_2026.pdf",
+      "wave": 1,
+      "category": "facilities",
+      "num_pages": 4,
+      "chunks_count": 8,
+      "file_size_bytes": 7218,
+      "doc_hash": "91fa4606907e0623ddeedc17d8a9ade3bcb312e8dd8210dca29a6164a68cb9ba",
+      "ingest_ms": 473.25
+    },
+    {
+      "doc_id": "DOC-13",
+      "filename": "project_borealis_charter.pdf",
+      "wave": 2,
+      "category": "projects",
+      "num_pages": 18,
+      "chunks_count": 36,
+      "file_size_bytes": 30006,
+      "doc_hash": "811f822af1c094f870fc6ca54e1477dafef2a2b71465352111f2b5eb0bcf665d",
+      "ingest_ms": 1416.41
+    },
+    {
+      "doc_id": "DOC-14",
+      "filename": "vault_storage_compliance_2026.pdf",
+      "wave": 2,
+      "category": "security",
+      "num_pages": 18,
+      "chunks_count": 36,
+      "file_size_bytes": 30378,
+      "doc_hash": "27a32a0057e2a38b2b590aa45156d2037c2c50b6cae1db53c0319d769d8bb1df",
+      "ingest_ms": 1392.11
+    },
+    {
+      "doc_id": "DOC-15",
+      "filename": "hr_remote_work_apac_2026.pdf",
+      "wave": 2,
+      "category": "hr_policies",
+      "num_pages": 16,
+      "chunks_count": 32,
+      "file_size_bytes": 27256,
+      "doc_hash": "a0b7c6c49658c0626aefedd2717e6aeea19583f3639a1ce0a884475f273e810c",
+      "ingest_ms": 1425.89
+    },
+    {
+      "doc_id": "DOC-16",
+      "filename": "hr_benefits_plans_2025_archived.pdf",
+      "wave": 2,
+      "category": "benefits",
+      "num_pages": 16,
+      "chunks_count": 32,
+      "file_size_bytes": 26985,
+      "doc_hash": "3e79faef44e5d85976c28385e9ed44d3839c5b1f454fab2a7400d9f2d4546e90",
+      "ingest_ms": 1359.23
+    },
+    {
+      "doc_id": "DOC-17",
+      "filename": "sec_vendor_cloud_ai_2026.pdf",
+      "wave": 2,
+      "category": "security",
+      "num_pages": 18,
+      "chunks_count": 36,
+      "file_size_bytes": 30817,
+      "doc_hash": "6deafe8e1ec9a3af7515657f5cb73c89fbe122dc593e286c2b5340db1c357188",
+      "ingest_ms": 1747.9
+    },
+    {
+      "doc_id": "DOC-18",
+      "filename": "eng_k8s_runbook_2026.pdf",
+      "wave": 2,
+      "category": "engineering",
+      "num_pages": 18,
+      "chunks_count": 36,
+      "file_size_bytes": 30539,
+      "doc_hash": "41916bab6faf8220fb55fc625be32ea3924f7b2ec1277f788580e5d177d982d0",
+      "ingest_ms": 1618.09
+    },
+    {
+      "doc_id": "DOC-19",
+      "filename": "fin_vendor_sla_tiers_2026.pdf",
+      "wave": 2,
+      "category": "finance",
+      "num_pages": 16,
+      "chunks_count": 32,
+      "file_size_bytes": 27181,
+      "doc_hash": "260ab6e0b7b99067f10df8014a04bec37608ecffd5082d1366365dd8edc0a5bd",
+      "ingest_ms": 1659.45
+    },
+    {
+      "doc_id": "DOC-20",
+      "filename": "ops_facilities_tokyo_2026.pdf",
+      "wave": 2,
+      "category": "facilities",
+      "num_pages": 14,
+      "chunks_count": 28,
+      "file_size_bytes": 23900,
+      "doc_hash": "e09a0f36f90c7c2302a2984482e726c122afb626f66eb92cbf0a38d30ece337d",
+      "ingest_ms": 1625.81
+    },
+    {
+      "doc_id": "DOC-21",
+      "filename": "project_cobalt_charter.pdf",
+      "wave": 2,
+      "category": "projects",
+      "num_pages": 16,
+      "chunks_count": 32,
+      "file_size_bytes": 26884,
+      "doc_hash": "ce6baa9d76b62a7af98226529573265a61b68736ccefc0145e38542cac53c015",
+      "ingest_ms": 1587.26
+    },
+    {
+      "doc_id": "DOC-22",
+      "filename": "vortex_cluster_operations.pdf",
+      "wave": 2,
+      "category": "engineering",
+      "num_pages": 16,
+      "chunks_count": 32,
+      "file_size_bytes": 26907,
+      "doc_hash": "cf97e61876c51970b810856508aa23ade3f50c2a9965b8b590e3e4c10f9fdf18",
+      "ingest_ms": 1605.06
+    },
+    {
+      "doc_id": "DOC-23",
+      "filename": "legal_retention_us_2026.pdf",
+      "wave": 2,
+      "category": "legal",
+      "num_pages": 16,
+      "chunks_count": 32,
+      "file_size_bytes": 27117,
+      "doc_hash": "796ded4f038648d3798b52992f4b9f22dbb1efe6dfecdf316988949b953ba969",
+      "ingest_ms": 1463.2
+    },
+    {
+      "doc_id": "DOC-24",
+      "filename": "hr_onboarding_checklist_2026.pdf",
+      "wave": 2,
+      "category": "facilities",
+      "num_pages": 16,
+      "chunks_count": 32,
+      "file_size_bytes": 27157,
+      "doc_hash": "23c6f16248662089704f69b0b3b1aacb88bc0a56fbaaf55a1af99bb03e2d5b7d",
+      "ingest_ms": 1740.15
+    },
+    {
+      "doc_id": "DOC-25",
+      "filename": "eng_release_2023_archive.pdf",
+      "wave": 3,
+      "category": "engineering",
+      "num_pages": 22,
+      "chunks_count": 44,
+      "file_size_bytes": 36580,
+      "doc_hash": "6f38a6292f3d2bb50350bbb454274bff5d390cba281bda23672978517c440974",
+      "ingest_ms": 1734.41
+    },
+    {
+      "doc_id": "DOC-26",
+      "filename": "eng_release_2024_archive.pdf",
+      "wave": 3,
+      "category": "engineering",
+      "num_pages": 22,
+      "chunks_count": 44,
+      "file_size_bytes": 36619,
+      "doc_hash": "9848e570543a8dccdf58708beafa6c30926d4ec63189f30c78206f3a0ef83e88",
+      "ingest_ms": 1886.32
+    },
+    {
+      "doc_id": "DOC-27",
+      "filename": "eng_database_sharding_2026.pdf",
+      "wave": 3,
+      "category": "engineering",
+      "num_pages": 22,
+      "chunks_count": 44,
+      "file_size_bytes": 36925,
+      "doc_hash": "a4750ad36e671d1119444c19f7a88519db1dc872d1f0bebd41e916a92d391fb6",
+      "ingest_ms": 1634.17
+    },
+    {
+      "doc_id": "DOC-28",
+      "filename": "sec_pentest_report_2025.pdf",
+      "wave": 3,
+      "category": "security",
+      "num_pages": 22,
+      "chunks_count": 44,
+      "file_size_bytes": 36785,
+      "doc_hash": "1c7999bc1faa583dd6ae5ed21a5f2387ea58a46cfbc9f07bb26eb895af0f1929",
+      "ingest_ms": 1777.89
+    },
+    {
+      "doc_id": "DOC-29",
+      "filename": "sec_key_management_2026.pdf",
+      "wave": 3,
+      "category": "security",
+      "num_pages": 22,
+      "chunks_count": 44,
+      "file_size_bytes": 36667,
+      "doc_hash": "a56e49f5a209612aff3d4b08b6f5071338d250e8f232cda035aab4810715dc0c",
+      "ingest_ms": 1959.69
+    },
+    {
+      "doc_id": "DOC-30",
+      "filename": "fin_travel_schedule_latam_2026.pdf",
+      "wave": 3,
+      "category": "finance",
+      "num_pages": 22,
+      "chunks_count": 44,
+      "file_size_bytes": 36497,
+      "doc_hash": "bda27a917ab9434d560bad03327e5a903c75df3b253579b3ab84ee1a24bf2443",
+      "ingest_ms": 1950.47
+    },
+    {
+      "doc_id": "DOC-31",
+      "filename": "fin_cloud_cost_allocation_2026.pdf",
+      "wave": 3,
+      "category": "finance",
+      "num_pages": 20,
+      "chunks_count": 40,
+      "file_size_bytes": 33368,
+      "doc_hash": "3d5038bf81319e1b3da3afca7c7826db8763c2b2f5fa6b7816130d304b47a0e1",
+      "ingest_ms": 1863.07
+    },
+    {
+      "doc_id": "DOC-32",
+      "filename": "hr_parental_leave_global_2026.pdf",
+      "wave": 3,
+      "category": "benefits",
+      "num_pages": 20,
+      "chunks_count": 40,
+      "file_size_bytes": 33708,
+      "doc_hash": "50a11bec9c29e3446d64befb9e3117b8ebe32d9cc7316aa01cfa4d8ae80c9afc",
+      "ingest_ms": 1847.28
+    },
+    {
+      "doc_id": "DOC-33",
+      "filename": "hr_performance_review_2026.pdf",
+      "wave": 3,
+      "category": "hr_policies",
+      "num_pages": 20,
+      "chunks_count": 40,
+      "file_size_bytes": 33633,
+      "doc_hash": "38e9630ca0ffa78c30bc0b5c5e847f7b23d185fbc91499534f848e2e477c1753",
+      "ingest_ms": 1711.02
+    },
+    {
+      "doc_id": "DOC-34",
+      "filename": "legal_open_source_licensing_2026.pdf",
+      "wave": 3,
+      "category": "legal",
+      "num_pages": 20,
+      "chunks_count": 40,
+      "file_size_bytes": 33765,
+      "doc_hash": "7450936f53aa345cb93d1f98666bc2853e1062b0a7698ab7e71fa44970313222",
+      "ingest_ms": 1852.75
+    },
+    {
+      "doc_id": "DOC-35",
+      "filename": "ops_london_facilities_2026.pdf",
+      "wave": 3,
+      "category": "facilities",
+      "num_pages": 20,
+      "chunks_count": 40,
+      "file_size_bytes": 33265,
+      "doc_hash": "a696b0e2bacf11e26b374b78e28dc43ee778b856077a7c3aec6291c09db8c8a6",
+      "ingest_ms": 1758.83
+    },
+    {
+      "doc_id": "DOC-36",
+      "filename": "project_delta_roadmap.pdf",
+      "wave": 3,
+      "category": "projects",
+      "num_pages": 20,
+      "chunks_count": 40,
+      "file_size_bytes": 33720,
+      "doc_hash": "494db73b15e3899e5016230a1dc0ccf4dd911b0f8c1b21cf4bcdd63482de2a6f",
+      "ingest_ms": 1865.41
+    },
+    {
+      "doc_id": "DOC-37",
+      "filename": "eng_observability_telemetry_2026.pdf",
+      "wave": 4,
+      "category": "engineering",
+      "num_pages": 42,
+      "chunks_count": 84,
+      "file_size_bytes": 70074,
+      "doc_hash": "49623368bb3bad6fa7b6bb0beb0d77129fa0c71443f67dcbcc277792c5c2bcc0",
+      "ingest_ms": 2850.71
+    },
+    {
+      "doc_id": "DOC-38",
+      "filename": "eng_edge_gateway_operations_2026.pdf",
+      "wave": 4,
+      "category": "engineering",
+      "num_pages": 42,
+      "chunks_count": 84,
+      "file_size_bytes": 69925,
+      "doc_hash": "dbc969d267a8c9aee39e081dd24a542d9d957a74d7d89c2a7338ff8202526eeb",
+      "ingest_ms": 2911.09
+    },
+    {
+      "doc_id": "DOC-39",
+      "filename": "sec_soc2_audit_evidence_2025.pdf",
+      "wave": 4,
+      "category": "security",
+      "num_pages": 42,
+      "chunks_count": 84,
+      "file_size_bytes": 69890,
+      "doc_hash": "bf3848c967f43f041adcf3ce2fdf4f9a63fb5edfb6f3355bbe0b44211bc4283f",
+      "ingest_ms": 3032.41
+    },
+    {
+      "doc_id": "DOC-40",
+      "filename": "sec_endpoint_dlp_policy_2026.pdf",
+      "wave": 4,
+      "category": "security",
+      "num_pages": 42,
+      "chunks_count": 84,
+      "file_size_bytes": 69670,
+      "doc_hash": "bc109836a9c437cc832bc358922bf5fb99e628b878c843aeae1ff1878f5cb52b",
+      "ingest_ms": 2873.05
+    },
+    {
+      "doc_id": "DOC-41",
+      "filename": "fin_annual_budget_fy2026.pdf",
+      "wave": 4,
+      "category": "finance",
+      "num_pages": 42,
+      "chunks_count": 84,
+      "file_size_bytes": 69727,
+      "doc_hash": "96157fe4f0b7a4c2b243d8d5c764ce6eaaeb269145144b2b4e0ed796f46f77d4",
+      "ingest_ms": 3106.37
+    },
+    {
+      "doc_id": "DOC-42",
+      "filename": "fin_quarterly_tax_compliance_2026.pdf",
+      "wave": 4,
+      "category": "finance",
+      "num_pages": 42,
+      "chunks_count": 84,
+      "file_size_bytes": 69699,
+      "doc_hash": "e074f157cd658e78fbfd6704f7f9c3013d9532fc1b01df7e809a86aae32d9172",
+      "ingest_ms": 2987.05
+    },
+    {
+      "doc_id": "DOC-43",
+      "filename": "hr_learning_stipend_2026.pdf",
+      "wave": 4,
+      "category": "benefits",
+      "num_pages": 42,
+      "chunks_count": 84,
+      "file_size_bytes": 70357,
+      "doc_hash": "236930fbc7563ba207847fa844d3d29a1dcead2b162cfc28cbc024af62151c94",
+      "ingest_ms": 3084.29
+    },
+    {
+      "doc_id": "DOC-44",
+      "filename": "hr_wellness_equity_2026.pdf",
+      "wave": 4,
+      "category": "benefits",
+      "num_pages": 42,
+      "chunks_count": 84,
+      "file_size_bytes": 69958,
+      "doc_hash": "34588bae499110cc83c4acde4a83d0720772c95b73060f39272f6ca04276579e",
+      "ingest_ms": 2916.4
+    },
+    {
+      "doc_id": "DOC-45",
+      "filename": "legal_vendor_dpa_template_2026.pdf",
+      "wave": 4,
+      "category": "legal",
+      "num_pages": 42,
+      "chunks_count": 84,
+      "file_size_bytes": 69815,
+      "doc_hash": "cdc337453ca8e1ba406898bb0afab1df2a5e5ca298099d21c2f1877ef6f1f6b4",
+      "ingest_ms": 3231.24
+    },
+    {
+      "doc_id": "DOC-46",
+      "filename": "ops_bangalore_facilities_2026.pdf",
+      "wave": 4,
+      "category": "facilities",
+      "num_pages": 42,
+      "chunks_count": 84,
+      "file_size_bytes": 69970,
+      "doc_hash": "78987458d162447194b5fda37f5026893df2200e436e80c24aac263e6f2647b9",
+      "ingest_ms": 2976.68
+    },
+    {
+      "doc_id": "DOC-47",
+      "filename": "project_helios_charter.pdf",
+      "wave": 4,
+      "category": "projects",
+      "num_pages": 42,
+      "chunks_count": 84,
+      "file_size_bytes": 70235,
+      "doc_hash": "9bd581b7bff7d75512df72bea72663e21c5bdc2f6dc07aed455317fa520c1d80",
+      "ingest_ms": 3136.11
+    },
+    {
+      "doc_id": "DOC-48",
+      "filename": "eng_disaster_playbooks_2024_legacy.pdf",
+      "wave": 4,
+      "category": "security",
+      "num_pages": 42,
+      "chunks_count": 84,
+      "file_size_bytes": 70096,
+      "doc_hash": "74af6bb816eb7d998fd7522c3aa0e719aa3b5dd8ca52becf498257e2ee44ddc0",
+      "ingest_ms": 2957.5
+    }
+  ],
+  "seeded_facts": [
+    {
+      "fact_id": "F-FACT-01",
+      "doc_id": "DOC-01",
+      "filename": "hr_remote_work_us_2026.pdf",
+      "page": 2,
+      "chunk_ids": [
+        "hr_remote_work_us_2026.pdf_p2_c0"
+      ],
+      "required_value_tokens": [
+        "10:30",
+        "3:30",
+        "est",
+        "teams"
+      ],
+      "entity_label": "US Core Hours",
+      "fact_text": "US Core Collaboration Hours (2026): All US-based remote engineers must remain active on Microsoft Teams between 10:30 AM and 3:30 PM EST Monday through Thursday. Fridays are designated Unscheduled Focus Days."
+    },
+    {
+      "fact_id": "F-NUM-01",
+      "doc_id": "DOC-01",
+      "filename": "hr_remote_work_us_2026.pdf",
+      "page": 4,
+      "chunk_ids": [
+        "hr_remote_work_us_2026.pdf_p4_c0"
+      ],
+      "required_value_tokens": [
+        "2,150",
+        "2026-04-15",
+        "3,400"
+      ],
+      "entity_label": "US Home Office Stipend",
+      "fact_text": "US Relocation & Ergonomic Stipend Revision (Effective 2026-04-15): Full-time US engineers receive a $2,150 USD home office setup allowance administered through Meridian Workday Portal, while temporary relocation lodging is capped at $3,400 USD."
+    },
+    {
+      "fact_id": "F-DISC-01",
+      "doc_id": "DOC-02",
+      "filename": "hr_remote_work_emea_2026.pdf",
+      "page": 2,
+      "chunk_ids": [
+        "hr_remote_work_emea_2026.pdf_p2_c0"
+      ],
+      "required_value_tokens": [
+        "09:00",
+        "14:00",
+        "cet",
+        "1,750"
+      ],
+      "entity_label": "EMEA Core Hours",
+      "fact_text": "EMEA Core Collaboration Hours (2026): All EMEA-based remote engineers must remain active on Microsoft Teams between 09:00 and 14:00 CET Monday through Friday. EMEA annual ergonomic office setup allowance is EUR 1,750."
+    },
+    {
+      "fact_id": "F-DISC-02",
+      "doc_id": "DOC-03",
+      "filename": "hr_travel_policy_us_2024_legacy.pdf",
+      "page": 3,
+      "chunk_ids": [
+        "hr_travel_policy_us_2024_legacy.pdf_p3_c1"
+      ],
+      "required_value_tokens": [
+        "68",
+        "275",
+        "2024"
+      ],
+      "entity_label": "2024 Travel Legacy",
+      "fact_text": "ARCHIVED 2024 US Travel Meal & Hotel Caps: Under the 2024 US travel schedule (superseded in 2026), daily domestic meal per-diem was $68 USD and nightly hotel lodging in New York or San Francisco was capped at $275 USD."
+    },
+    {
+      "fact_id": "F-DISC-03",
+      "doc_id": "DOC-04",
+      "filename": "hr_travel_policy_us_2026.pdf",
+      "page": 3,
+      "chunk_ids": [
+        "hr_travel_policy_us_2026.pdf_p3_c1"
+      ],
+      "required_value_tokens": [
+        "92",
+        "365",
+        "2026"
+      ],
+      "entity_label": "2026 Travel Active",
+      "fact_text": "ACTIVE 2026 US Travel Meal & Hotel Caps: Effective January 1, 2026, daily US domestic meal per-diem is $92 USD and nightly hotel lodging in Tier-A cities (New York and San Francisco) is capped at $365 USD."
+    },
+    {
+      "fact_id": "F-ENT-01",
+      "doc_id": "DOC-05",
+      "filename": "hr_benefits_plans_2026.pdf",
+      "page": 2,
+      "chunk_ids": [
+        "hr_benefits_plans_2026.pdf_p2_c0"
+      ],
+      "required_value_tokens": [
+        "3,200",
+        "1,100",
+        "450",
+        "silver",
+        "gold",
+        "bronze"
+      ],
+      "entity_label": "Medical Tiers",
+      "fact_text": "2026 Medical Plan Annual Deductible & Out-of-Pocket Comparison: Bronze HSA Plan carries a $3,200 individual deductible ($6,400 family out-of-pocket max); Silver PPO Plan carries a $1,100 individual deductible; Gold Executive PPO carries a $450 individual deductible."
+    },
+    {
+      "fact_id": "F-FACT-02",
+      "doc_id": "DOC-05",
+      "filename": "hr_benefits_plans_2026.pdf",
+      "page": 4,
+      "chunk_ids": [
+        "hr_benefits_plans_2026.pdf_p4_c0"
+      ],
+      "required_value_tokens": [
+        "6%",
+        "2-year",
+        "380"
+      ],
+      "entity_label": "401k and Vision",
+      "fact_text": "Meridian 401(k) Match & Vision Benefit (2026): Employer matches 100% of deferrals up to 6% of base salary with a 2-year cliff vesting schedule, and provides a $380 annual prescription eyewear reimbursement."
+    },
+    {
+      "fact_id": "F-ENT-02",
+      "doc_id": "DOC-06",
+      "filename": "eng_workstation_specs_2026.pdf",
+      "page": 2,
+      "chunk_ids": [
+        "eng_workstation_specs_2026.pdf_p2_c0"
+      ],
+      "required_value_tokens": [
+        "3050",
+        "4gb",
+        "4070",
+        "12gb",
+        "64 gb"
+      ],
+      "entity_label": "Workstation Matrix",
+      "fact_text": "2026 Standard Engineering Workstation Matrix: Track A Mobile Developer Laptops ship with NVIDIA RTX 3050 Laptop GPU (4GB VRAM) and 16 GB RAM; Track B Systems Research Workstations ship with NVIDIA RTX 4070 GPU (12GB VRAM) and 64 GB RAM."
+    },
+    {
+      "fact_id": "F-MHOP-01A",
+      "doc_id": "DOC-06",
+      "filename": "eng_workstation_specs_2026.pdf",
+      "page": 3,
+      "chunk_ids": [
+        "eng_workstation_specs_2026.pdf_p3_c1"
+      ],
+      "required_value_tokens": [
+        "tier-2",
+        "llama3.2:3b",
+        "4096"
+      ],
+      "entity_label": "Tier-2 Assignment",
+      "fact_text": "Local Inference Quota Approval Rule: Any team provisioning Track A 4GB VRAM workstations for quantized 3B LLM testing must assign llama3.2:3b with num_ctx=4096 under Tier-2 Architecture Review Governance."
+    },
+    {
+      "fact_id": "F-ENT-03",
+      "doc_id": "DOC-07",
+      "filename": "sec_incident_response_2026.pdf",
+      "page": 2,
+      "chunk_ids": [
+        "sec_incident_response_2026.pdf_p2_c0"
+      ],
+      "required_value_tokens": [
+        "elena rostova",
+        "15",
+        "8810",
+        "marcus vance",
+        "45",
+        "8844",
+        "priya nair",
+        "8892"
+      ],
+      "entity_label": "SOC Severity Contacts",
+      "fact_text": "2026 SOC Severity Response Matrix: Sev-1 Critical breaches require Incident Commander Elena Rostova acknowledgment within 15 minutes (ext. 8810); Sev-2 High alerts route to Deputy Lead Marcus Vance within 45 minutes (ext. 8844); Sev-3 Medium alerts route to On-Call Triage Engineer Priya Nair within 4 hours (ext. 8892)."
+    },
+    {
+      "fact_id": "F-MHOP-01B",
+      "doc_id": "DOC-07",
+      "filename": "sec_incident_response_2026.pdf",
+      "page": 4,
+      "chunk_ids": [
+        "sec_incident_response_2026.pdf_p4_c0"
+      ],
+      "required_value_tokens": [
+        "6 hours",
+        "30 minutes",
+        "tier-2"
+      ],
+      "entity_label": "Tier-2 Recovery SLA",
+      "fact_text": "Tier-2 Governance Disaster Recovery SLA: All services and workstation fleets governed under Tier-2 Architecture Review must complete encrypted key-escrow backup recovery drills within 6 hours RTO and 30 minutes RPO."
+    },
+    {
+      "fact_id": "F-NUM-02",
+      "doc_id": "DOC-08",
+      "filename": "fin_procurement_charter_2026.pdf",
+      "page": 2,
+      "chunk_ids": [
+        "fin_procurement_charter_2026.pdf_p2_c0"
+      ],
+      "required_value_tokens": [
+        "15,000",
+        "85,000",
+        "cfo",
+        "march 1, 2026"
+      ],
+      "entity_label": "PO Thresholds",
+      "fact_text": "Vendor Purchase Order Signature Thresholds (Effective March 1, 2026): Engineering Managers approve invoices up to $15,000; VP of Engineering approves $15,001 to $85,000; CFO sign-off is mandatory for any commitment exceeding $85,000."
+    },
+    {
+      "fact_id": "F-MHOP-02A",
+      "doc_id": "DOC-09",
+      "filename": "project_apollo_charter.pdf",
+      "page": 2,
+      "chunk_ids": [
+        "project_apollo_charter.pdf_p2_c0"
+      ],
+      "required_value_tokens": [
+        "kenji sato",
+        "aurora cluster",
+        "4,200"
+      ],
+      "entity_label": "Apollo Leadership",
+      "fact_text": "Project Apollo Infrastructure Lead & Cluster Mapping: Project Apollo is an internal RAG telemetry platform led by Program Director Kenji Sato and hosted exclusively inside Aurora Cluster Region us-east-a with a monthly cloud reserve budget of $4,200."
+    },
+    {
+      "fact_id": "F-MHOP-02B",
+      "doc_id": "DOC-10",
+      "filename": "aurora_cluster_operations.pdf",
+      "page": 3,
+      "chunk_ids": [
+        "aurora_cluster_operations.pdf_p3_c1"
+      ],
+      "required_value_tokens": [
+        "us-central-b",
+        "9443",
+        "45 days",
+        "aurora"
+      ],
+      "entity_label": "Aurora Failover",
+      "fact_text": "Aurora Cluster Region Failover & Port Allocation: Aurora Cluster Region us-east-a maintains automatic failover to us-central-b on internal gRPC port 9443 and enforces mandatory mTLS client certificate rotation every 45 days."
+    },
+    {
+      "fact_id": "F-NUM-03",
+      "doc_id": "DOC-11",
+      "filename": "legal_data_retention_eu_2026.pdf",
+      "page": 2,
+      "chunk_ids": [
+        "legal_data_retention_eu_2026.pdf_p2_c0"
+      ],
+      "required_value_tokens": [
+        "180",
+        "7 years",
+        "2026-06-01"
+      ],
+      "entity_label": "EU Retention",
+      "fact_text": "EU Customer Interaction Log Retention Mandate: Under Meridian GDPR Annex IV (revised 2026-06-01), raw query audit logs in EU data centers are retained for exactly 180 calendar days before automated cryptographic erasure, whereas billing tax invoices are held for 7 years."
+    },
+    {
+      "fact_id": "F-FACT-03",
+      "doc_id": "DOC-12",
+      "filename": "ops_facilities_hq_2026.pdf",
+      "page": 2,
+      "chunk_ids": [
+        "ops_facilities_hq_2026.pdf_p2_c0"
+      ],
+      "required_value_tokens": [
+        "austin",
+        "orange",
+        "18:30",
+        "cst"
+      ],
+      "entity_label": "HQ Visitor Policy",
+      "fact_text": "HQ Visitor Escort & Badge Expiration Policy: External contractors and guests entering the Austin HQ Building 4 Lab must sign an NDA at Desk Alpha, wear orange temporary badges expiring daily at 18:30 CST, and remain escorted at all times."
+    },
+    {
+      "fact_id": "F-MHOP-03A",
+      "doc_id": "DOC-13",
+      "filename": "project_borealis_charter.pdf",
+      "page": 9,
+      "chunk_ids": [
+        "project_borealis_charter.pdf_p9_c1"
+      ],
+      "required_value_tokens": [
+        "mcs-409",
+        "v-900",
+        "borealis"
+      ],
+      "entity_label": "Borealis Storage",
+      "fact_text": "Project Borealis Compliance & Storage Assignment: Project Borealis processes aggregated healthcare telemetry and is governed by Meridian Compliance Standard MCS-409 utilizing Vault Storage Profile V-900."
+    },
+    {
+      "fact_id": "F-MHOP-03B",
+      "doc_id": "DOC-14",
+      "filename": "vault_storage_compliance_2026.pdf",
+      "page": 11,
+      "chunk_ids": [
+        "vault_storage_compliance_2026.pdf_p11_c1"
+      ],
+      "required_value_tokens": [
+        "fips 140-3",
+        "level 3",
+        "3 of 5",
+        "v-900"
+      ],
+      "entity_label": "V-900 HSM",
+      "fact_text": "Vault Storage Profile V-900 Hardware HSM Rules: Storage Profile V-900 mandates dual-custody FIPS 140-3 Level 3 hardware security modules with split-key quorum recovery requiring 3 of 5 Security Council signers."
+    },
+    {
+      "fact_id": "F-DISC-04",
+      "doc_id": "DOC-15",
+      "filename": "hr_remote_work_apac_2026.pdf",
+      "page": 7,
+      "chunk_ids": [
+        "hr_remote_work_apac_2026.pdf_p7_c1"
+      ],
+      "required_value_tokens": [
+        "10:00",
+        "3:00",
+        "jst",
+        "240,000"
+      ],
+      "entity_label": "APAC Core Hours",
+      "fact_text": "APAC Core Collaboration Hours & Stipend (2026): APAC engineers in Tokyo and Singapore maintain core collaboration hours between 10:00 AM and 3:00 PM JST/SGT Monday through Friday, with an annual home ergonomics stipend of JPY 240,000."
+    },
+    {
+      "fact_id": "F-DISC-05",
+      "doc_id": "DOC-16",
+      "filename": "hr_benefits_plans_2025_archived.pdf",
+      "page": 5,
+      "chunk_ids": [
+        "hr_benefits_plans_2025_archived.pdf_p5_c1"
+      ],
+      "required_value_tokens": [
+        "2,900",
+        "950",
+        "4%",
+        "2025"
+      ],
+      "entity_label": "2025 Benefits Legacy",
+      "fact_text": "HISTORICAL 2025 Medical Plan Deductibles (Superseded): In plan year 2025, Bronze HSA carried a $2,900 individual deductible, Silver PPO carried a $950 deductible, and 401(k) match capped at 4% of salary."
+    },
+    {
+      "fact_id": "F-FACT-04",
+      "doc_id": "DOC-17",
+      "filename": "sec_vendor_cloud_ai_2026.pdf",
+      "page": 6,
+      "chunk_ids": [
+        "sec_vendor_cloud_ai_2026.pdf_p6_c0"
+      ],
+      "required_value_tokens": [
+        "bge-small-en-v1.5",
+        "25 mb",
+        "200 pages"
+      ],
+      "entity_label": "AI Upload Limits",
+      "fact_text": "Approved Air-Gapped Local Embedding & LLM Policy (2026): Engineering teams running on-premise RAG pipelines must execute embeddings locally using BAAI/bge-small-en-v1.5 on CPU (`HF_OFFLINE=true` once cached) and limit PDF single-file uploads to 25 MB / 200 pages maximum."
+    },
+    {
+      "fact_id": "F-ENT-04",
+      "doc_id": "DOC-18",
+      "filename": "eng_k8s_runbook_2026.pdf",
+      "page": 12,
+      "chunk_ids": [
+        "eng_k8s_runbook_2026.pdf_p12_c0"
+      ],
+      "required_value_tokens": [
+        "gateway-proxy",
+        "512mi",
+        "vector-indexer",
+        "4gi",
+        "12 pods"
+      ],
+      "entity_label": "K8s Pod Resources",
+      "fact_text": "Microservice Pod Resource & Autoscaling Targets: In cluster Production-Grid-A, the `gateway-proxy` service enforces 512Mi memory / 250m CPU requests, whereas `vector-indexer` workers enforce 4Gi memory / 2000m CPU with HPA scaling ceiling of 12 pods."
+    },
+    {
+      "fact_id": "F-NUM-04",
+      "doc_id": "DOC-19",
+      "filename": "fin_vendor_sla_tiers_2026.pdf",
+      "page": 8,
+      "chunk_ids": [
+        "fin_vendor_sla_tiers_2026.pdf_p8_c0"
+      ],
+      "required_value_tokens": [
+        "99.95%",
+        "15%",
+        "35%"
+      ],
+      "entity_label": "Platinum SLA",
+      "fact_text": "Platinum Supplier Uptime SLA & Service Credit Trigger (2026): Platinum Tier software vendors must uphold 99.95% monthly availability; monthly uptime dropping below 99.95% triggers an automatic 15% invoice credit, and below 99.00% triggers a 35% credit."
+    },
+    {
+      "fact_id": "F-FACT-05",
+      "doc_id": "DOC-20",
+      "filename": "ops_facilities_tokyo_2026.pdf",
+      "page": 6,
+      "chunk_ids": [
+        "ops_facilities_tokyo_2026.pdf_p6_c0"
+      ],
+      "required_value_tokens": [
+        "38,500",
+        "roppongi",
+        "locker bay east"
+      ],
+      "entity_label": "Tokyo Commuter",
+      "fact_text": "Tokyo Roppongi Office Commuter Rail Reimbursement: Permanent Tokyo employees receive up to JPY 38,500 monthly non-taxable commuter rail pass reimbursement and two earthquake emergency kits stored in Locker Bay East."
+    },
+    {
+      "fact_id": "F-MHOP-04A",
+      "doc_id": "DOC-21",
+      "filename": "project_cobalt_charter.pdf",
+      "page": 10,
+      "chunk_ids": [
+        "project_cobalt_charter.pdf_p10_c0"
+      ],
+      "required_value_tokens": [
+        "david lindqvist",
+        "vortex-mb9",
+        "cobalt"
+      ],
+      "entity_label": "Cobalt Architect",
+      "fact_text": "Project Cobalt Settlement Auditor & Cutover Window: Project Cobalt handles nightly ACH batch clearing under Lead Architect David Lindqvist and uses Message Bus Cluster Vortex-MB9."
+    },
+    {
+      "fact_id": "F-MHOP-04B",
+      "doc_id": "DOC-22",
+      "filename": "vortex_cluster_operations.pdf",
+      "page": 13,
+      "chunk_ids": [
+        "vortex_cluster_operations.pdf_p13_c1"
+      ],
+      "required_value_tokens": [
+        "14 days",
+        "5671",
+        "30 days",
+        "vortex-mb9"
+      ],
+      "entity_label": "Vortex-MB9 Specs",
+      "fact_text": "Message Bus Cluster Vortex-MB9 Queue Retention & TLS Policy: Vortex-MB9 retains dead-letter queues for 14 days on broker port 5671 and rotates broker TLS leaf certificates every 30 days."
+    },
+    {
+      "fact_id": "F-DISC-06",
+      "doc_id": "DOC-23",
+      "filename": "legal_retention_us_2026.pdf",
+      "page": 9,
+      "chunk_ids": [
+        "legal_retention_us_2026.pdf_p9_c1"
+      ],
+      "required_value_tokens": [
+        "5 years",
+        "90 days",
+        "worm"
+      ],
+      "entity_label": "US Retention",
+      "fact_text": "US Financial & Telemetry Log Retention vs EU Schedule: Unlike EMEA's 180-day raw interaction deletion window, US SOX-scoped transaction logs must be preserved for 5 years in immutable WORM buckets, while non-SOX telemetry expires after 90 days."
+    },
+    {
+      "fact_id": "F-CONV-01_BASE",
+      "doc_id": "DOC-24",
+      "filename": "hr_onboarding_checklist_2026.pdf",
+      "page": 4,
+      "chunk_ids": [
+        "hr_onboarding_checklist_2026.pdf_p4_c0"
+      ],
+      "required_value_tokens": [
+        "fido2",
+        "48 hours",
+        "5c nano"
+      ],
+      "entity_label": "FIDO2 Enrollment",
+      "fact_text": "Hardware Asset Tagging & YubiKey Provisioning: Every incoming Meridian engineer receives two hardware FIDO2 security keys (primary USB-C model 5C Nano and backup USB-A key) and must enroll within 48 hours of account activation."
+    },
+    {
+      "fact_id": "F-NUM-05",
+      "doc_id": "DOC-27",
+      "filename": "eng_database_sharding_2026.pdf",
+      "page": 15,
+      "chunk_ids": [
+        "eng_database_sharding_2026.pdf_p15_c1"
+      ],
+      "required_value_tokens": [
+        "200",
+        "32",
+        "250,000"
+      ],
+      "entity_label": "HNSW Specs",
+      "fact_text": "Vector Index HNSW Construction Parameters (2026): Production vector partitions enforce cosine distance metric with `ef_construction=200`, `M=32`, and maximum segment cap of 250,000 vectors per shard."
+    },
+    {
+      "fact_id": "F-ENT-05",
+      "doc_id": "DOC-29",
+      "filename": "sec_key_management_2026.pdf",
+      "page": 14,
+      "chunk_ids": [
+        "sec_key_management_2026.pdf_p14_c0"
+      ],
+      "required_value_tokens": [
+        "10 years",
+        "36 months",
+        "90 days",
+        "zurich"
+      ],
+      "entity_label": "Key Rotation Cadence",
+      "fact_text": "Cryptographic Ceremony Rotation Intervals: Root CA offline keys rotate every 10 years inside Zurich Vault B; Intermediate Signing Keys rotate every 36 months; API JWKS signing keys rotate every 90 days."
+    },
+    {
+      "fact_id": "F-FACT-06",
+      "doc_id": "DOC-32",
+      "filename": "hr_parental_leave_global_2026.pdf",
+      "page": 12,
+      "chunk_ids": [
+        "hr_parental_leave_global_2026.pdf_p12_c0"
+      ],
+      "required_value_tokens": [
+        "18",
+        "2,500",
+        "100%"
+      ],
+      "entity_label": "Global Parental Leave",
+      "fact_text": "Global Caregiver & Adoption Leave Benefit (2026): Primary and secondary caregivers receive 18 consecutive weeks at 100% base salary plus up to $2,500 emergency backup childcare reimbursement per calendar year."
+    },
+    {
+      "fact_id": "F-NUM-06",
+      "doc_id": "DOC-34",
+      "filename": "legal_open_source_licensing_2026.pdf",
+      "page": 11,
+      "chunk_ids": [
+        "legal_open_source_licensing_2026.pdf_p11_c1"
+      ],
+      "required_value_tokens": [
+        "21 calendar days",
+        "agpl-3.0",
+        "apache-2.0"
+      ],
+      "entity_label": "OSS Approval",
+      "fact_text": "Forbidden AGPL Exception Cutoff: Dependencies under Apache-2.0, MIT, and BSD-3-Clause are auto-approved; GPL-3.0 and AGPL-3.0 packages require written Legal OSS Committee sign-off under Ticket Prefix OSS-REQ at least 21 calendar days pre-release."
+    },
+    {
+      "fact_id": "F-MHOP-05A",
+      "doc_id": "DOC-36",
+      "filename": "project_delta_roadmap.pdf",
+      "page": 16,
+      "chunk_ids": [
+        "project_delta_roadmap.pdf_p16_c0"
+      ],
+      "required_value_tokens": [
+        "ml-kem-768",
+        "edge-gw-alpha",
+        "2026-09-01"
+      ],
+      "entity_label": "Project Delta Cipher",
+      "fact_text": "Project Delta ML-KEM Cipher Adoption Target: Project Delta mandates ML-KEM-768 hybrid key exchange across Gateway Group Edge-GW-Alpha starting 2026-09-01."
+    },
+    {
+      "fact_id": "F-MHOP-05B",
+      "doc_id": "DOC-38",
+      "filename": "eng_edge_gateway_operations_2026.pdf",
+      "page": 29,
+      "chunk_ids": [
+        "eng_edge_gateway_operations_2026.pdf_p29_c1"
+      ],
+      "required_value_tokens": [
+        "4,500",
+        "12 seconds",
+        "edge-gw-alpha"
+      ],
+      "entity_label": "Edge-GW-Alpha Limits",
+      "fact_text": "Edge-GW-Alpha Ingress Burst & Timeout Caps: Edge-GW-Alpha enforces a maximum concurrent TLS handshake rate of 4,500 req/s per POP and a strict upstream read timeout of 12 seconds."
+    },
+    {
+      "fact_id": "F-ENT-06",
+      "doc_id": "DOC-43",
+      "filename": "hr_learning_stipend_2026.pdf",
+      "page": 31,
+      "chunk_ids": [
+        "hr_learning_stipend_2026.pdf_p31_c1"
+      ],
+      "required_value_tokens": [
+        "1,800",
+        "3,200",
+        "principal"
+      ],
+      "entity_label": "Education Split",
+      "fact_text": "2026 Education & Conference Reimbursement Split: Full-time Software Engineers receive $1,800 annually for technical certifications and books, whereas Principal Engineers receive $3,200 annually when pre-approved in Workday Learning."
+    },
+    {
+      "fact_id": "F-MHOP-06A",
+      "doc_id": "DOC-44",
+      "filename": "hr_wellness_equity_2026.pdf",
+      "page": 24,
+      "chunk_ids": [
+        "hr_wellness_equity_2026.pdf_p24_c0"
+      ],
+      "required_value_tokens": [
+        "225",
+        "900",
+        "well-q26"
+      ],
+      "entity_label": "WELL-Q26",
+      "fact_text": "Quarterly Physical & Mental Wellness Allowance: Eligible staff receive $225 per quarter ($900 annually) reimbursed under Benefit Code WELL-Q26."
+    },
+    {
+      "fact_id": "F-FACT-07",
+      "doc_id": "DOC-46",
+      "filename": "ops_bangalore_facilities_2026.pdf",
+      "page": 35,
+      "chunk_ids": [
+        "ops_bangalore_facilities_2026.pdf_p35_c1"
+      ],
+      "required_value_tokens": [
+        "07:15",
+        "ist",
+        "14",
+        "1.2 mw"
+      ],
+      "entity_label": "Bangalore Operations",
+      "fact_text": "Bangalore Campus Shuttle & Lab Backup Power: Meridian Bangalore Outer Ring Road Hub operates 14 electric commuter shuttles starting at 07:15 IST and runs dual 1.2 MW UPS backup generators."
+    },
+    {
+      "fact_id": "F-MHOP-06B",
+      "doc_id": "DOC-47",
+      "filename": "project_helios_charter.pdf",
+      "page": 38,
+      "chunk_ids": [
+        "project_helios_charter.pdf_p38_c0"
+      ],
+      "required_value_tokens": [
+        "45 calendar days",
+        "well-q26"
+      ],
+      "entity_label": "WELL-Q26 Deadline",
+      "fact_text": "WELL-Q26 Wellness Reimbursement Submission Deadline: Expense claims coded WELL-Q26 must be uploaded within 45 calendar days following quarter close in the Meridian Expense Mobile App."
+    }
+  ]
+}
